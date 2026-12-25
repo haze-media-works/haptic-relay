@@ -3,7 +3,7 @@
 
 이 프로젝트는 노트북 Codex가 담당하는 데스크톱 앱이다. PC의 플랫폼 프로젝트와 코드 저장소를 공유하지 않는다.
 공유 노트 저장소: `C:\Users\user\AI_NOTES`
-원격 저장소: `https://github.com/immigration2000/AI_NOTES.git`
+원격 저장소: `https://github.com/haze-media-works/dev-notes.git`
 
 ### 작업 시작 전
 

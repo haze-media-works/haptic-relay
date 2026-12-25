@@ -5,7 +5,7 @@
 ## 1. 현재 기준점
 
 - 작성 기준: 2026-08-29 KST
-- 앱 저장소: `https://github.com/immigration2000/haptic-relay-desktop.git`
+- 앱 저장소: `https://github.com/haze-media-works/haptic-relay.git` (2026-12-25 이전. 옛 이름 `haptic-relay-desktop`)
 - 원격 정본 브랜치: `main`
 - 릴리스 기준 태그: `v0.1.1-demo.10` (태그가 가리키는 원격 커밋을 정본으로 사용)
 - 현재 노트북 최신 worktree: `C:\Users\user\Documents\Claude\Projects\haptic-relay-desktop\.worktrees\viewer-motion-delay-pr`
@@ -34,7 +34,7 @@ PandaTV 같은 외부 방송 플랫폼에서도 플랫폼 영상 시스템과 �
 ### Windows 앱
 
 - 최신 릴리스: `v0.1.1-demo.10`
-- 릴리스 페이지: `https://github.com/immigration2000/haptic-relay-desktop/releases/tag/v0.1.1-demo.10`
+- 릴리스 페이지: `https://github.com/haze-media-works/haptic-relay/releases/tag/v0.1.1-demo.10`
 - EXE: `Haptic.Relay-0.1.1-demo.10-win-x64.exe`
 - 크기: `107,297,690` bytes
 - SHA-256: `394d79369e1a6395312e3b08e2cd2930b5072ba14e060c782027b78688d7c664`

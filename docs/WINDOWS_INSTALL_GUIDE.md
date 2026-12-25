@@ -15,7 +15,7 @@
 
 ## 2. 공식 설치 파일 다운로드
 
-1. [Haptic Relay v0.1.1 Demo 10 릴리스](https://github.com/immigration2000/haptic-relay-desktop/releases/tag/v0.1.1-demo.10)를 엽니다.
+1. [Haptic Relay v0.1.1 Demo 10 릴리스](https://github.com/haze-media-works/haptic-relay/releases/tag/v0.1.1-demo.10)를 엽니다.
 2. `Assets`에서 `Haptic.Relay-0.1.1-demo.10-win-x64.exe`를 내려받습니다.
 
 GitHub가 자동으로 제공하는 `Source code` ZIP/TAR 파일은 개발 소스입니다. 일반 사용자는 Windows EXE를 받아야 합니다.

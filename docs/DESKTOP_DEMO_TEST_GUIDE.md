@@ -42,8 +42,8 @@ npm.cmd --version
 ### 방법 B: Git 사용
 
 ```powershell
-git clone --branch main https://github.com/immigration2000/haptic-relay-desktop.git
-cd haptic-relay-desktop
+git clone --branch main https://github.com/haze-media-works/haptic-relay.git
+cd haptic-relay
 ```
 
 ## 4. 의존성 설치

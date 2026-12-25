@@ -1,6 +1,10 @@
-# Haptic Relay Desktop
+# haptic-relay — Haptic Relay
 
-방송 플랫폼과 분리된 하드웨어 릴레이 시스템입니다. 데스크톱 앱은 하드웨어 연결과 방 UI를 담당하고, 별도 릴레이 서버가 방 생성/입장/모션 중계를 담당합니다.
+HAZE MEDIA WORKS 의 하드웨어 릴레이 시스템입니다. 어떤 방송 플랫폼을 쓰든, 스트리머의 모션을 시청자 기기로 중계합니다. 이 저장소에는 Windows 데스크톱 앱과 릴레이 서버가 함께 들어 있습니다.
+
+설치 파일은 [Releases](https://github.com/haze-media-works/haptic-relay/releases)에서 받습니다.
+
+데스크톱 앱은 하드웨어 연결과 방 UI를 담당하고, 별도 릴레이 서버가 방 생성/입장/모션 중계를 담당합니다.
 
 ## 문서
 
